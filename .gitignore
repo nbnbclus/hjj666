@@ -1,0 +1,26 @@
+# ===== 依赖与虚拟环境 =====
+.deps/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ===== 密钥：绝对不要提交 =====
+.env
+.env.*
+!.env.example
+
+# ===== 临时文件 / 日志 =====
+.tmp/
+*.log
+
+# ===== 运行期产生的工作区文件（保留示例 README 以便复现实验）=====
+workspace/*
+!workspace/README.md
+
+# ===== 编辑器 / 系统 =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
