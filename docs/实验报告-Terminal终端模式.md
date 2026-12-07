@@ -431,6 +431,6 @@ README.md 共有 47 行，是一份关于 **py-tiny-claw 工作区**的介绍文
 
 ## 八、提交信息
 
-- GitHub 代码仓库：**待填写（推送后补上）**
+- GitHub 代码仓库：**https://github.com/nbnbclus/hjj666**
 - 仓库内报告位置：`docs/实验报告-Terminal终端模式.md`、`docs/实验报告-飞书集成.md`
 - 提交前检查：`git status --short` 中无 `.env`、无密钥、无 `__pycache__`

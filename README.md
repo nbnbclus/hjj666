@@ -3,6 +3,8 @@
 > 课程「AI 智能体开发基础」实验作业 —— **飞书集成**（Reporter 汇报接口与飞书机器人）与 **终端模式**（TerminalReporter）。
 >
 > 一个"小而完整"的 Agent 引擎：**Provider** 调模型、**Engine** 跑循环、**Tools** 动手干活、**Reporter** 决定汇报发到哪里。
+>
+> 代码仓库：**https://github.com/nbnbclus/hjj666**
 
 ---
 
